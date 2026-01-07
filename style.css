@@ -1,0 +1,81 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #6a85f1, #7f53ac);
+}
+
+/* Card */
+.container {
+  background: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 14px;
+  width: 90%;
+  max-width: 360px;
+  text-align: center;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* Labels (Numbers) */
+.myLabels {
+  display: block;
+  font-size: 2.4rem;
+  font-weight: 600;
+  margin: 0.6rem 0;
+  color: #4a4a4a;
+}
+
+/* Individual label colors */
+#label1 {
+  color: #e63946; /* Red */
+}
+
+#label2 {
+  color: #3a86ff; /* Blue */
+}
+
+#label3 {
+  color: #2a9d8f; /* Green */
+}
+
+/* Button */
+#Rollbtn {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  background: #6a85f1;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+#Rollbtn:hover {
+  background: #5a74e6;
+  transform: translateY(-2px);
+}
+
+#Rollbtn:active {
+  transform: scale(0.97);
+}
+
+/* Mobile tweak */
+@media (max-width: 400px) {
+  .myLabels {
+    font-size: 2rem;
+  }
+}
