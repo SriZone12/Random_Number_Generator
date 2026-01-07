@@ -3,7 +3,7 @@ const mylabel1 = document.getElementById("label1");
 const mylabel2 = document.getElementById("label2");
 const mylabel3 = document.getElementById("label3");
 
-const max = 100;
+const max = 6;
 const min = 1;
 
 let myNum1;
