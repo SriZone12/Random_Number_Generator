@@ -11,9 +11,9 @@ let myNum2;
 let myNum3;
 
 myBtn.onclick = () => {
-  myNum1 = Math.floor(Math.random() * max - min) + min;
-  myNum2 = Math.floor(Math.random() * max - min) + min;
-  myNum3 = Math.floor(Math.random() * max - min) + min;
+  myNum1 = Math.floor(Math.random() * max) + min;
+  myNum2 = Math.floor(Math.random() * max) + min;
+  myNum3 = Math.floor(Math.random() * max) + min;
   label1.textContent = myNum1;
   label2.textContent = myNum2;
   label3.textContent = myNum3;
